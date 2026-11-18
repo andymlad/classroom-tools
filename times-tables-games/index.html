@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Times Tables Games – 60 Second Challenge &amp; Balloon Pop (Free)</title>
+<meta name="description" content="Free times tables games for the classroom and home: beat the 60-second challenge or pop the right balloon. Pick any tables 1–12, play full screen on the board.">
+<link rel="canonical" href="https://classroom-tools.co.uk/times-tables-games/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0F5257">
+<link rel="icon" href="/favicon.svg?v=20261117" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png?v=20261117" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261117">
+<meta property="og:type" content="website"><meta property="og:url" content="https://classroom-tools.co.uk/times-tables-games/"><meta property="og:site_name" content="Classroom Tools">
+<meta property="og:title" content="Times Tables Games – 60 Second Challenge &amp; Balloon Pop (Free)"><meta property="og:description" content="Free times tables games for the classroom and home: beat the 60-second challenge or pop the right balloon. Pick any tables 1–12, play full screen on the board.">
+<meta property="og:image" content="https://classroom-tools.co.uk/og-image.png?v=20261117"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Times Tables Games – 60 Second Challenge &amp; Balloon Pop (Free)"><meta name="twitter:description" content="Free times tables games for the classroom and home: beat the 60-second challenge or pop the right balloon. Pick any tables 1–12, play full screen on the board."><meta name="twitter:image" content="https://classroom-tools.co.uk/og-image.png?v=20261117">
+<link rel="preload" href="/fonts/lexend-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v=20261117"><link rel="stylesheet" href="/tools.css?v=20261117">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Times tables games", "url": "https://classroom-tools.co.uk/times-tables-games/", "applicationCategory": "EducationalApplication", "operatingSystem": "Any (runs in your web browser)", "isAccessibleForFree": true, "inLanguage": "en-GB", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which ages are the games for?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly Years 2 to 6 (ages 6–11), but anyone can play – pick easier or harder tables to suit."}}, {"@type": "Question", "name": "Are high scores saved?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, your best score for each mix of tables is saved in your browser on this device."}}, {"@type": "Question", "name": "Do the games need sound?", "acceptedAnswer": {"@type": "Answer", "text": "No. Sound effects are optional – switch them off in the settings."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Classroom Tools", "item": "https://classroom-tools.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Times tables games", "item": "https://classroom-tools.co.uk/times-tables-games/"}]}]}</script>
+</head>
+<body data-page="ttgame">
+<header class="top"><div class="top-in">
+  <a class="logo" href="/" aria-label="Classroom Tools – home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="20" y="7" width="24" height="15" rx="6" fill="none" stroke="#FFC845" stroke-width="5.5"/>
+<rect x="5" y="19" width="54" height="38" rx="9" fill="#FFC845"/><rect x="5" y="31" width="54" height="5" fill="#E5A92A"/><rect x="26.5" y="27" width="11" height="13" rx="3" fill="#FF6B5B"/></svg>Classroom <span>Tools</span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+  <nav class="nav" id="nav" aria-label="Tools"><a href="/">All tools</a><a href="/times-tables-test/">Times tables</a><a href="/phonics-flashcards/">Phonics</a><a href="/random-name-picker/">Name picker</a><a href="/group-generator/">Groups</a><a href="/seating-plan/">Seating</a><a href="/classroom-jobs/">Jobs</a><a href="/scoreboard/">Scoreboard</a><a href="/whiteboard/">Whiteboard</a><a href="/noise-meter/">Noise</a><a class="sister" href="https://classroomtimer.co.uk/">⏱️ Timers ↗</a></nav>
+</div></header>
+<main>
+<div class="hero"><h1>Times tables games</h1><p>Two quick games to make times tables practice fun – race the clock or pop the right balloon. Beat your best score!</p></div>
+<section class="card tt" id="tg">
+    <div id="tgSetup">
+      <div class="chips" id="tgModes"><button type="button" data-m="race" class="on">⏱️ 60-second challenge</button><button type="button" data-m="pop">🎈 Balloon pop</button></div>
+      <p class="tg-desc" id="tgDesc"></p>
+      <h2 class="sec">Which times tables?</h2><div class="chips tt-tables" id="ttTables" role="group" aria-label="Which times tables"></div>
+      <div class="grid-fields tt-opts" style="max-width:520px;margin:0 auto"><label class="field">Questions<select id="tgOps"><option value="x">Multiplication ×</option><option value="d">Division ÷</option><option value="m">Mixed</option></select></label>
+        <label class="field">Sound<select id="tgSound"><option value="on">On</option><option value="off">Off</option></select></label></div>
+      <div class="ctrl"><button class="btn go" id="tgStart" type="button">Play</button></div>
+      <div id="tgBest"></div>
+    </div>
+    <div class="stage tt-stage tg-stage" id="stage" hidden><button class="fs-btn" id="fsBtn" type="button"></button>
+      <div class="tt-top"><span id="tgLeft"></span><span id="tgScore"></span></div>
+      <div class="tt-q" id="tgQ"></div>
+      <div id="tgPlay"></div>
+      <div class="tt-feedback" id="tgFb" aria-live="polite"></div>
+      <button class="small-btn tt-quit" id="tgQuit" type="button">✕ Stop</button>
+    </div>
+    <div id="tgResult" hidden></div>
+  </section>
+</main>
+<section class="info"><h2>The games</h2>
+  <h3>⏱️ 60-second challenge</h3><p>Answer as many questions as you can in one minute. Get five right in a row for a 🔥 streak. Your best score for each set of tables is saved, so there’s always a score to beat.</p>
+  <h3>🎈 Balloon pop</h3><p>Four balloons, one right answer. Pop the right balloon before the fuse runs out – you have three lives. Great on an interactive whiteboard: children come up and tap the balloon.</p>
+  <h2>Tips for the classroom</h2>
+  <ul><li>Play in teams: each team takes a turn at the 60-second challenge and you write the scores on the board.</li><li>Start with one table, then mix two or three tables once children are confident.</li><li>Use division to practise the inverse facts.</li></ul>
+  <h2>More classroom tools</h2><div class="tools"><a class="tool" href="/times-tables-test/"><i>✖️</i><b>Times tables test</b><span>Timed practice, mixed ÷ and ×, and Year 4 MTC-style checks.</span></a><a class="tool" href="/printable-times-tables/"><i>🖨️</i><b>Printable times tables</b><span>Grids, single tables and practice sheets with answers.</span></a><a class="tool" href="/random-name-picker/"><i>🎯</i><b>Random name picker</b><span>Saved class lists, no repeats until everyone has had a turn.</span></a><a class="tool" href="/group-generator/"><i>👥</i><b>Group generator</b><span>Split the class into random groups in one tap.</span></a><a class="tool" href="/noise-meter/"><i>🔊</i><b>Classroom noise meter</b><span>Shows how loud the room is – green, amber, red.</span></a><a class="tool" href="/seating-plan/"><i>🪑</i><b>Seating plan generator</b><span>Make a seating plan from your class list – tap to swap.</span></a><a class="tool" href="/scoreboard/"><i>🏆</i><b>Team scoreboard</b><span>Team points and house points for the board.</span></a><a class="tool" href="/teaching-clock/"><i>🕰️</i><b>Teaching clock</b><span>Drag the hands to learn to tell the time.</span></a><a class="tool" href="/hundred-square/"><i>💯</i><b>Hundred square</b><span>Colour patterns, multiples, primes and hidden numbers.</span></a><a class="tool" href="/number-line/"><i>📏</i><b>Number line</b><span>Any range – negatives, decimals – with jumps.</span></a><a class="tool" href="/dice-and-spinner/"><i>🎲</i><b>Dice and spinner</b><span>Roll up to 6 dice or spin your own wheel.</span></a><a class="tool" href="/phonics-flashcards/"><i>🔤</i><b>Phonics flashcards</b><span>Phase 2–5 sounds, tricky words, alien words and a word builder.</span></a><a class="tool" href="/whiteboard/"><i>🖊️</i><b>Mini whiteboard</b><span>Draw and write on the board – pens, lines and backgrounds.</span></a><a class="tool" href="/classroom-jobs/"><i>🧑‍🏫</i><b>Classroom jobs rota</b><span>Give out class jobs and move everyone on each week.</span></a><a class="tool" href="/fundraising-thermometer/"><i>🌡️</i><b>Fundraising thermometer</b><span>Show your total rising – with a cash counter.</span></a></div><h2>Classroom timers</h2><p>Countdowns, stopwatches and clocks are on our sister site, <a href="https://classroomtimer.co.uk/">Classroom Timer</a>.</p><div class="tools"><a class="tool ext" href="https://classroomtimer.co.uk/" target="_blank" rel="noopener"><i>⏱️</i><b>Classroom timer</b><span>Big countdown for the board.</span></a><a class="tool ext" href="https://classroomtimer.co.uk/fun-timers/" target="_blank" rel="noopener"><i>🐢</i><b>Fun timers</b><span>Animal race, sand timer, traffic light, candle.</span></a><a class="tool ext" href="https://classroomtimer.co.uk/races/" target="_blank" rel="noopener"><i>🦆</i><b>Emoji & duck races</b><span>A fun way to pick a winner.</span></a><a class="tool ext" href="https://classroomtimer.co.uk/exam-timer/" target="_blank" rel="noopener"><i>📝</i><b>Exam timer</b><span>Reading time, extra time and warnings.</span></a><a class="tool ext" href="https://classroomtimer.co.uk/clock/" target="_blank" rel="noopener"><i>🕒</i><b>Classroom clock</b><span>Analogue, digital and flip clock.</span></a></div><h2>Questions</h2><details><summary>Which ages are the games for?</summary><p>Mostly Years 2 to 6 (ages 6–11), but anyone can play – pick easier or harder tables to suit.</p></details><details><summary>Are high scores saved?</summary><p>Yes, your best score for each mix of tables is saved in your browser on this device.</p></details><details><summary>Do the games need sound?</summary><p>No. Sound effects are optional – switch them off in the settings.</p></details></section>
+<footer><div class="foot-in">
+  <div class="foot-links"><a href="/times-tables-test/">Times tables test</a> · <a href="/times-tables-games/">Times tables games</a> · <a href="/printable-times-tables/">Printable times tables</a> · <a href="/random-name-picker/">Random name picker</a> · <a href="/group-generator/">Group generator</a> · <a href="/noise-meter/">Classroom noise meter</a> · <a href="/seating-plan/">Seating plan generator</a> · <a href="/scoreboard/">Team scoreboard</a> · <a href="/teaching-clock/">Teaching clock</a> · <a href="/hundred-square/">Hundred square</a> · <a href="/number-line/">Number line</a> · <a href="/dice-and-spinner/">Dice and spinner</a> · <a href="/phonics-flashcards/">Phonics flashcards</a> · <a href="/whiteboard/">Mini whiteboard</a> · <a href="/classroom-jobs/">Classroom jobs rota</a> · <a href="/fundraising-thermometer/">Fundraising thermometer</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></div>
+  <div>Timers: <a href="https://classroomtimer.co.uk/">classroomtimer.co.uk</a> – our sister site</div>
+  <div><strong>100% free</strong> – no sign-up, no adverts, nothing to download. Everything runs on your device – apart from the contact form, nothing you type is sent anywhere. <a href="/privacy/">Privacy</a>.</div>
+  <div>© 2026 classroom-tools.co.uk</div>
+</div></footer>
+<script src="/common.js?v=20261117"></script><script src="/pages/backup.js?v=20261117"></script><script src="/pages/tables.js?v=20261117"></script><script src="/pages/tt-games.js?v=20261117"></script>
+<script data-goatcounter="https://classroomtools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
