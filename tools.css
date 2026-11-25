@@ -355,3 +355,15 @@
 .wb-shapes .wb-fill{width:auto;padding:0 10px}
 .wb-bar select.wb-more{height:38px;width:auto;max-width:104px;font-weight:600}
 .wb-bar select.wb-more.on{border-color:var(--brand);background:#e3f3f1;box-shadow:inset 0 0 0 1px var(--brand)}
+
+.tt-paper{text-align:center;margin:4px 0 0;color:var(--muted);font-size:.92rem}.tt-paper a{font-weight:700}
+.pt-qs li.gap span{min-width:0}.pt-qs li.gap b{min-width:2.4em;margin:0 3px}
+.tt-gap{display:inline-block;min-width:1.4em;padding:0 .15em;margin:0 .08em;border:4px dashed var(--brand);border-radius:.2em;color:var(--brand);line-height:1.05}
+.stage.gapq #ttAns{visibility:hidden}
+
+.mtc-hero{text-align:center;background:linear-gradient(135deg,#e3f3f1,#fff6d6);border-radius:20px;padding:22px 16px;margin-bottom:14px}
+.mtc-k{margin:0 0 10px;font-weight:700;color:var(--brand);font-size:.9rem;letter-spacing:.02em}
+.btn.mtc-go{font-size:1.3rem;padding:16px 30px}
+.mtc-sub{margin:10px 0 0;color:var(--muted);font-size:.92rem}
+.mtc-own{border:1.5px solid var(--line);border-radius:14px;padding:4px 14px;background:#fff}
+.mtc-own summary{cursor:pointer;font-weight:700;padding:10px 0}

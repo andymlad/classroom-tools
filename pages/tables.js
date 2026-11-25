@@ -25,13 +25,21 @@ TT.fact = (t, n, op) => op === 'd'
   ? { a: t * n, b: t, op, text: `${t * n} ÷ ${t}`, answer: n, key: `${t * n}÷${t}` }
   : { a: n, b: t, op, text: `${n} × ${t}`, answer: n * t, key: `${n}×${t}` };
 
-// Build a list of questions. ops: 'x' | 'd' | 'm'. inOrder: 1×t, 2×t … for each table.
+// Missing number fact, k = 0: n × ? = nt   1: ? × t = nt   2: ? ÷ t = n
+TT.gap = (t, n, k) => k === 0 ? { op: 'g', text: `${n} × ? = ${n * t}`, answer: t, gap: 1, key: `g0:${t}:${n}` }
+  : k === 1 ? { op: 'g', text: `? × ${t} = ${n * t}`, answer: n, gap: 1, key: `g1:${t}:${n}` }
+  : { op: 'g', text: `? ÷ ${t} = ${n}`, answer: n * t, gap: 1, key: `g2:${t}:${n}` };
+// The whole fact with the answer in bold, e.g. "3 × <b>4</b> = 12" or "12 ÷ 3 = <b>4</b>"
+TT.show = (q, ans) => q.gap ? TT.esc(q.text).replace('?', `<b>${ans}</b>`) : `${TT.esc(q.text)} = <b>${ans}</b>`;
+// Build a list of questions. ops: 'x' | 'd' | 'm' | 'g' (missing numbers) | 'a' (all). inOrder: 1×t, 2×t … for each table.
 TT.questions = (tables, ops, count, inOrder, maxN) => {
   maxN = maxN || 12;
   const pool = [];
   tables.forEach(t => { for(let n = 1; n <= maxN; n++){
-    if(ops === 'x' || ops === 'm') pool.push(TT.fact(t, n, 'x'));
-    if(ops === 'd' || ops === 'm') pool.push(TT.fact(t, n, 'd'));
+    if(ops === 'x' || ops === 'm' || ops === 'a') pool.push(TT.fact(t, n, 'x'));
+    if(ops === 'd' || ops === 'm' || ops === 'a') pool.push(TT.fact(t, n, 'd'));
+    if(ops === 'g') for(let k = 0; k < 3; k++) pool.push(TT.gap(t, n, k));
+    if(ops === 'a') pool.push(TT.gap(t, n, (t + n) % 3));
   } });
   if(!pool.length) return [];
   if(inOrder){ const out = []; while(out.length < count) out.push(...pool); return out.slice(0, count); }
