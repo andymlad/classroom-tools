@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classroom Dice &amp; Spinner – Free Online Dice Roller and Spinner</title>
+<meta name="description" content="Free classroom dice and spinner: roll up to 6 dice (d6 dots or d4–d100), or spin a wheel of your own numbers, words or colours. Big and clear on the board.">
+<link rel="canonical" href="https://classroom-tools.co.uk/dice-and-spinner/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0F5257">
+<link rel="icon" href="/favicon.svg?v=20261130" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png?v=20261130" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261130">
+<meta property="og:type" content="website"><meta property="og:url" content="https://classroom-tools.co.uk/dice-and-spinner/"><meta property="og:site_name" content="Classroom Tools">
+<meta property="og:title" content="Classroom Dice &amp; Spinner – Free Online Dice Roller and Spinner"><meta property="og:description" content="Free classroom dice and spinner: roll up to 6 dice (d6 dots or d4–d100), or spin a wheel of your own numbers, words or colours. Big and clear on the board.">
+<meta property="og:image" content="https://classroom-tools.co.uk/og-image.png?v=20261130"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Classroom Dice &amp; Spinner – Free Online Dice Roller and Spinner"><meta name="twitter:description" content="Free classroom dice and spinner: roll up to 6 dice (d6 dots or d4–d100), or spin a wheel of your own numbers, words or colours. Big and clear on the board."><meta name="twitter:image" content="https://classroom-tools.co.uk/og-image.png?v=20261130">
+<link rel="preload" href="/fonts/lexend-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v=20261130"><link rel="stylesheet" href="/tools.css?v=20261130">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Dice and spinner", "url": "https://classroom-tools.co.uk/dice-and-spinner/", "applicationCategory": "EducationalApplication", "operatingSystem": "Any (runs in your web browser)", "isAccessibleForFree": true, "inLanguage": "en-GB", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are the dice fair?", "acceptedAnswer": {"@type": "Answer", "text": "Yes – each roll uses your browser’s secure random number generator, so every number has an equal chance."}}, {"@type": "Question", "name": "Can I put names on the spinner?", "acceptedAnswer": {"@type": "Answer", "text": "Yes – type anything, one option per line. For picking pupils, the random name picker also stops anyone being picked twice."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Classroom Tools", "item": "https://classroom-tools.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Dice and spinner", "item": "https://classroom-tools.co.uk/dice-and-spinner/"}]}]}</script>
+</head>
+<body data-page="dice">
+<header class="top"><div class="top-in">
+  <a class="logo" href="/" aria-label="Classroom Tools – home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="20" y="7" width="24" height="15" rx="6" fill="none" stroke="#FFC845" stroke-width="5.5"/>
+<rect x="5" y="19" width="54" height="38" rx="9" fill="#FFC845"/><rect x="5" y="31" width="54" height="5" fill="#E5A92A"/><rect x="26.5" y="27" width="11" height="13" rx="3" fill="#FF6B5B"/></svg>Classroom <span>Tools</span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+  <nav class="nav" id="nav" aria-label="Tools"><a href="/">All tools</a><a href="/times-tables-test/">Times tables</a><a href="/phonics-flashcards/">Phonics</a><a href="/random-name-picker/">Name picker</a><a href="/group-generator/">Groups</a><a href="/seating-plan/">Seating</a><a href="/classroom-jobs/">Jobs</a><a href="/scoreboard/">Scoreboard</a><a href="/whiteboard/">Whiteboard</a><a href="/noise-meter/">Noise</a><a class="sister" href="https://classroomtimer.co.uk/">⏱️ Timers ↗</a></nav>
+</div></header>
+<main>
+<div class="hero"><h1>Dice and spinner</h1><p>Roll up to six big dice or spin a wheel of your own options – for maths games, choosing activities or taking turns.</p></div>
+<section class="card" id="ds">
+    <div class="chips" id="dsTabs"><button type="button" data-t="dice" class="on">🎲 Dice</button><button type="button" data-t="spin">🎡 Spinner</button></div>
+    <div class="stage ds-stage" id="stage"><button class="fs-btn" id="fsBtn" type="button"></button>
+      <div id="dsDice"><div class="ds-roll" id="dsRoll" role="button" aria-label="Roll the dice"></div><div class="ds-total" id="dsTotal"></div>
+        <div class="ctrl"><button class="btn go" id="dsGo" type="button">🎲 Roll</button></div><div class="ds-hist" id="dsHist"></div></div>
+      <div id="dsSpin" hidden><div class="sp-wrap"><div class="sp-pointer"></div><svg class="sp-wheel" id="spWheel" viewBox="0 0 320 320" role="button" aria-label="Spin the wheel"></svg></div>
+        <div class="ds-total" id="spResult"></div><div class="ctrl"><button class="btn go" id="spGo" type="button">🎡 Spin</button></div></div>
+    </div>
+    <div class="opts" id="dsOpts"><label>Dice <select id="dsN"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+      <label>Type <select id="dsSides"><option value="6">Dots (1–6)</option><option value="4">1–4</option><option value="8">1–8</option><option value="10">1–10</option><option value="12">1–12</option><option value="20">1–20</option><option value="100">1–100</option></select></label>
+      <label><input type="checkbox" id="dsSound"> Sound</label></div>
+    <div class="sp-opts"><div class="chips"><button type="button" data-sp="nums">1 – 10</button><button type="button" data-sp="cols">Colours</button><button type="button" data-sp="yes">Yes / No</button><button type="button" data-sp="abc">A B C D</button></div>
+      <label class="field">Spinner options – one per line (up to 24)<textarea id="spItems" rows="5"></textarea></label>
+      <label class="opts-l"><input type="checkbox" id="spRemove"> Remove each result after it’s picked</label></div>
+    <p class="hint">Space = roll or spin, F = full screen.</p>
+  </section>
+</main>
+<section class="info"><h2>Ideas for the dice and spinner</h2>
+  <ul><li><strong>Maths games</strong> – roll two dice and add, subtract or multiply them. Use the 1–10 or 1–12 dice for harder sums.</li>
+  <li><strong>Place value</strong> – roll three 1–10 dice to make hundreds, tens and ones.</li>
+  <li><strong>Choosing</strong> – put activities, questions or groups on the spinner and let it decide.</li></ul>
+  <p>Every roll and spin uses your browser’s secure random numbers, so it’s fair every time.</p>
+  <p>Need a bingo caller, a coin flip or Christmas bingo for the end of term? They’re on our sister site, <a href="https://random-number.co.uk/">random-number.co.uk</a>.</p>
+  <h2>More classroom tools</h2><div class="tools"><a class="tool" href="/times-tables-test/"><i>✖️</i><b>Times tables test</b><span>Timed practice, mixed ÷ and ×, and missing numbers.</span></a><a class="tool" href="/mtc-practice/"><i>📋</i><b>MTC practice (Year 4)</b><span>The Year 4 times table check – 25 questions, 6 seconds each.</span></a><a class="tool" href="/times-tables-games/"><i>🎈</i><b>Times tables games</b><span>60-second challenge and balloon pop for the board.</span></a><a class="tool" href="/printable-times-tables/"><i>🖨️</i><b>Printable times tables</b><span>Grids, single tables and practice sheets with answers.</span></a><a class="tool" href="/random-name-picker/"><i>🎯</i><b>Random name picker</b><span>Saved class lists, no repeats until everyone has had a turn.</span></a><a class="tool" href="/group-generator/"><i>👥</i><b>Group generator</b><span>A quick group maker – random groups in one tap.</span></a><a class="tool" href="/noise-meter/"><i>🔊</i><b>Classroom noise meter</b><span>Shows how loud the room is – green, amber, red.</span></a><a class="tool" href="/seating-plan/"><i>🪑</i><b>Seating plan generator</b><span>Make a seating plan from your class list – tap to swap.</span></a><a class="tool" href="/scoreboard/"><i>🏆</i><b>Team scoreboard</b><span>Team points and house points for the board.</span></a><a class="tool" href="/teaching-clock/"><i>🕰️</i><b>Teaching clock</b><span>Drag the hands to learn to tell the time.</span></a><a class="tool" href="/hundred-square/"><i>💯</i><b>Hundred square</b><span>Colour patterns, multiples, primes and hidden numbers.</span></a><a class="tool" href="/number-line/"><i>📏</i><b>Number line</b><span>Any range – negatives, decimals – with jumps.</span></a><a class="tool" href="/phonics-flashcards/"><i>🔤</i><b>Phonics flashcards</b><span>Phase 2–5 sounds, tricky words, alien words and a word builder.</span></a><a class="tool" href="/whiteboard/"><i>🖊️</i><b>Teaching whiteboard</b><span>Draw and write on the board – pens, shapes and backgrounds.</span></a><a class="tool" href="/classroom-jobs/"><i>🧑‍🏫</i><b>Classroom jobs rota</b><span>Give out class jobs and move everyone on each week.</span></a><a class="tool" href="/fundraising-thermometer/"><i>🌡️</i><b>Fundraising thermometer</b><span>Show your total rising – with a cash counter.</span></a></div><h2>Classroom timers</h2><p>Countdowns, stopwatches and clocks are on our sister site, <a href="https://classroomtimer.co.uk/">Classroom Timer</a>.</p><div class="tools"><a class="tool ext" href="https://classroomtimer.co.uk/" target="_blank" rel="noopener"><i>⏱️</i><b>Classroom timer</b><span>Big countdown for the board.</span></a><a class="tool ext" href="https://classroomtimer.co.uk/fun-timers/" target="_blank" rel="noopener"><i>🐢</i><b>Fun timers</b><span>Animal race, sand timer, traffic light, candle.</span></a><a class="tool ext" href="https://classroomtimer.co.uk/races/" target="_blank" rel="noopener"><i>🦆</i><b>Emoji & duck races</b><span>A fun way to pick a winner.</span></a><a class="tool ext" href="https://classroomtimer.co.uk/exam-timer/" target="_blank" rel="noopener"><i>📝</i><b>Exam timer</b><span>Reading time, extra time and warnings.</span></a><a class="tool ext" href="https://classroomtimer.co.uk/clock/" target="_blank" rel="noopener"><i>🕒</i><b>Classroom clock</b><span>Analogue, digital and flip clock.</span></a></div><h2>Questions</h2><details><summary>Are the dice fair?</summary><p>Yes – each roll uses your browser’s secure random number generator, so every number has an equal chance.</p></details><details><summary>Can I put names on the spinner?</summary><p>Yes – type anything, one option per line. For picking pupils, the random name picker also stops anyone being picked twice.</p></details></section>
+<footer><div class="foot-in">
+  <div class="foot-links"><a href="/times-tables-test/">Times tables test</a> · <a href="/mtc-practice/">MTC practice (Year 4)</a> · <a href="/times-tables-games/">Times tables games</a> · <a href="/printable-times-tables/">Printable times tables</a> · <a href="/random-name-picker/">Random name picker</a> · <a href="/group-generator/">Group generator</a> · <a href="/noise-meter/">Classroom noise meter</a> · <a href="/seating-plan/">Seating plan generator</a> · <a href="/scoreboard/">Team scoreboard</a> · <a href="/teaching-clock/">Teaching clock</a> · <a href="/hundred-square/">Hundred square</a> · <a href="/number-line/">Number line</a> · <a href="/dice-and-spinner/">Dice and spinner</a> · <a href="/phonics-flashcards/">Phonics flashcards</a> · <a href="/whiteboard/">Teaching whiteboard</a> · <a href="/classroom-jobs/">Classroom jobs rota</a> · <a href="/fundraising-thermometer/">Fundraising thermometer</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></div>
+  <div>Our other free sites: <a href="https://classroomtimer.co.uk/">Classroom Timer</a> (countdowns and timers) · <a href="https://random-number.co.uk/">Random Number</a> (bingo caller, dice, coin flip, spin the wheel)</div>
+  <div><strong>100% free</strong> – no sign-up, no adverts, nothing to download. Everything runs on your device – apart from the contact form, nothing you type is sent anywhere. <a href="/privacy/">Privacy</a>.</div>
+  <div>© 2026 classroom-tools.co.uk</div>
+</div></footer>
+<script src="/common.js?v=20261130"></script><script src="/pages/backup.js?v=20261130"></script><script src="/pages/tables.js?v=20261130"></script><script src="/pages/dice.js?v=20261130"></script>
+<script data-goatcounter="https://classroomtools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

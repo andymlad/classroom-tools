@@ -1,0 +1,4 @@
+# www and http go to the main address (permanent)
+http://classroom-tools.co.uk/*      https://classroom-tools.co.uk/:splat  301!
+http://www.classroom-tools.co.uk/*  https://classroom-tools.co.uk/:splat  301!
+https://www.classroom-tools.co.uk/* https://classroom-tools.co.uk/:splat  301!
