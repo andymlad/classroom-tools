@@ -17,7 +17,14 @@ CT.load = (key, def) => { try { const v = JSON.parse(localStorage.getItem('ct-' 
 CT.save = (key, val) => { try { localStorage.setItem('ct-' + key, JSON.stringify(val)); } catch(e) {} };
 
 // ---------- visit counting (GoatCounter, no cookies) ----------
-CT.track = name => { try { if(window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'use-' + name, title: 'Used: ' + name, event: true, no_session: true }); } catch(e) {} };
+/* Tool usage in GoatCounter (only the tool name is sent, never what people type):
+   use-NAME   – counted once per person per session (GoatCounter de-duplicates) = people who used it
+   press-NAME – counted every time = total uses. Contact forms are always counted once per send. */
+CT.track = name => { try { const gc = window.goatcounter; if(!gc || !gc.count) return;
+  if(name === 'contact-form-sent'){ gc.count({ path: 'use-contact-form-sent', title: 'Used: contact-form-sent', event: true, no_session: true }); return; }
+  gc.count({ path: 'use-' + name, title: 'Used: ' + name, event: true });
+  gc.count({ path: 'press-' + name, title: 'Pressed: ' + name, event: true, no_session: true });
+} catch(e) {} };
 
 // ---------- sound, made in the browser (no files) ----------
 let actx = null;
