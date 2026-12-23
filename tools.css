@@ -367,3 +367,8 @@
 .mtc-sub{margin:10px 0 0;color:var(--muted);font-size:.92rem}
 .mtc-own{border:1.5px solid var(--line);border-radius:14px;padding:4px 14px;background:#fff}
 .mtc-own summary{cursor:pointer;font-weight:700;padding:10px 0}
+/* MTC facts table */
+.mtc-facts{width:100%;border-collapse:collapse;margin:8px 0 18px;font-size:.98rem}
+.mtc-facts th,.mtc-facts td{text-align:left;padding:9px 12px;border-bottom:1px solid #e3ebe9;vertical-align:top}
+.mtc-facts th{width:34%;font-weight:700;color:#14323a;white-space:nowrap}
+@media (max-width:560px){.mtc-facts th{white-space:normal;width:40%}}
